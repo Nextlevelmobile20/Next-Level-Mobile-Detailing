@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next Level Mobile Detailing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f8f8;
+      color: #222;
+    }
+    header {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      color: #a020f0;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #a020f0;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+    }
+    .package, .addon {
+      margin-bottom: 15px;
+    }
+    button {
+      background: #a020f0;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    button:hover {
+      background: #7a18b1;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Next Level Mobile Detailing</h1>
+  <p>📞 214-970-5577 | ✉️ nextlevelmobile20@gmail.com</p>
+</header>
+
+<section>
+  <h2>🚘 Detailing Packages</h2>
+
+  <div class="package">
+    <strong>Express Wash</strong><br>
+    Sedan – $25 | Compact SUV – $30 | Full SUV/Truck – $35<br>
+    <a href="tel:2149705577"><button>📞 Call to Book</button></a>
+    <a href="mailto:nextlevelmobile20@gmail.com"><button>✉️ Email to Book</button></a>
+  </div>
+
+  <div class="package">
+    <strong>Exterior Detail</strong><br>
+    Sedan – $95 | Compact SUV – $110 | Full SUV/Truck – $130<br>
+    <a href="tel:2149705577"><button>📞 Call to Book</button></a>
+    <a href="mailto:nextlevelmobile20@gmail.com"><button>✉️ Email to Book</button></a>
+  </div>
+
+  <div class="package">
+    <strong>Interior Detail</strong><br>
+    Sedan – $85 | Compact SUV – $100 | Full SUV/Truck – $120<br>
+    <a href="tel:2149705577"><button>📞 Call to Book</button></a>
+    <a href="mailto:nextlevelmobile20@gmail.com"><button>✉️ Email to Book</button></a>
+  </div>
+
+  <div class="package">
+    <strong>Full Detail</strong><br>
+    Sedan – $160 | Compact SUV – $205 | Full SUV/Truck – $250<br>
+    <a href="tel:2149705577"><button>📞 Call to Book</button></a>
+    <a href="mailto:nextlevelmobile20@gmail.com"><button>✉️ Email to Book</button></a>
+  </div>
+
+  <div class="package">
+    <strong>Deluxe Full Detail</strong><br>
+    Sedan – $290 | Compact SUV – $340 | Full SUV/Truck – $420<br>
+    <a href="tel:2149705577"><button>📞 Call to Book</button></a>
+    <a href="mailto:nextlevelmobile20@gmail.com"><button>✉️ Email to Book</button></a>
+  </div>
+</section>
+
+<section>
+  <h2>✨ Add-Ons & Extras</h2>
+  <div class="addon">Ceramic Boost (from $120)</div>
+  <div class="addon">Paint Correction (1-step) $100–$250</div>
+  <div class="addon">Headlight Restoration $45</div>
+  <div class="addon">Engine Bay Clean $40</div>
+  <div class="addon">Pet Hair Removal $40–$90</div>
+  <div class="addon">Odor Treatment $80</div>
+  <a href="tel:2149705577"><button>📞 Call to Add</button></a>
+  <a href="mailto:nextlevelmobile20@gmail.com"><button>✉️ Email to Add</button></a>
+</section>
+
+<section>
+  <h2>📍 Mobile / Travel & Policies</h2>
+  <p>- Mobile service included up to 10 miles (then $1.00/mile round trip)</p>
+  <p>- $25 deposit may be required for first-time or large bookings</p>
+  <p>- Please cancel or reschedule 24 hours before appointment to avoid a fee</p>
+</section>
+
+<footer>
+  <p>© 2025 Next Level Mobile Detailing | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
